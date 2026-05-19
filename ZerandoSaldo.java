@@ -19,4 +19,4 @@ public class ZerandoSaldo {
     }
 }
 
-/* %n - pula linha */
+/* Programa que implementa um método que mostra o saldo atual formatado.*/

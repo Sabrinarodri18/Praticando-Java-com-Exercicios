@@ -1,19 +1,21 @@
 public class resumoLivro {
-    String title;
-    String author;
-    int pages;
+    String titulo;
+    String autor;
+    int pag;
 
     void exibirInformacoes() {
         System.out.printf("%s de %s com %d páginas",
-                title, author, pages);
+                titulo, autor, pag);
     }
 
     public static void main(String[] args) {
         resumoLivro livro = new resumoLivro();
-        livro.title = "As coisas que você só vê quando desacelera";
-        livro.author = "Haemin Sunim";
-        livro.pages = 256;
+        livro.titulo = "As coisas que você só vê quando desacelera";
+        livro.autor = "Haemin Sunim";
+        livro.pag = 256;
         livro.exibirInformacoes();
-       /* System.out.println(); pula linha*/
     }
 }
+
+
+/* programa que desenvolve uma estrutura que armazena dados de obras literárias e as exibe em um formato padronizado, facilitando a consulta por outros leitores */

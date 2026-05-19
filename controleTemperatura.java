@@ -28,3 +28,5 @@ public class controleTemperatura {
         local2.verificarTemperatura();
     }
 }
+
+/* o programa deve não apenas registrar a temperatura, mas também alertar quando as condições saírem do ideal  */

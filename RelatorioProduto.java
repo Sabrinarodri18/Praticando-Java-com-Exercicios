@@ -1,28 +1,31 @@
 public class RelatorioProduto {
-    String name;
-    double price;
-    int amount;
+    String nome;
+    double preco;
+    int quantidade;
 
     void exibirInformacoes() {
-        System.out.printf("Produto: %s - price: %.2f - amount: %d",
-                name, price, amount);
+        System.out.printf("Produto: %s - preco: %.2f - quantidade: %d",
+                nome, preco, quantidade);
     }
 
     public static void main(String[] args) {
         RelatorioProduto produto1 = new RelatorioProduto();
-        produto1.name = "Computador";
-        produto1.price = 1000;
-        produto1.amount = 1;
+        produto1.nome = "Computador";
+        produto1.preco = 1000;
+        produto1.quantidade = 1;
         produto1.exibirInformacoes();
         System.out.println(); /*pula linha*/
 
         RelatorioProduto produto2 = new RelatorioProduto();
-        produto2.name =  "Mouse";
-        produto2.price = 45.00;
-        produto2.amount = 2;
+        produto2.nome =  "Mouse";
+        produto2.preco = 45.00;
+        produto2.quantidade = 2;
         produto2.exibirInformacoes();
     }
 }
+
+
+/* Programa que cria um sistema que armazena as informações de cada item e gera um relatório para facilitar a gestão do estoque. */
 
 /*
  * % significa que vai entrar um valor
